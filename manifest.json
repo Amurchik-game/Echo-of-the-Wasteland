@@ -1,0 +1,25 @@
+{
+  "name": "Echo of the Wasteland",
+  "short_name": "Echo Wasteland",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#14200a",
+  "theme_color": "#1e2814",
+  "description": "Выживание в токсичной пустоши: бои, крафт, рыбалка и торговля",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
